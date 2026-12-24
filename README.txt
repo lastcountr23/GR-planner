@@ -2,10 +2,11 @@ GUEST ROOM PLANNER — INSTALLATION GUIDE
 
 WHAT'S INCLUDED
 - Four-room booking calendar and register
-- Guest name, GR/room number (1–4), check-in/check-out, notes
-- Automatic night count and clash prevention
+- Guest name, GR/room number (1–4), check-in/check-out dates, ETA, ETD and notes
+- Inclusive booked-date count and clash prevention (both check-in and check-out dates count as booked)
 - Date-range availability checker
-- Edit/cancel bookings and search register
+- Tap any calendar date to see that day’s guest bookings and the booked/available status of all four rooms
+- Edit/cancel bookings from the Bookings register and search guests
 - JSON backup/restore and CSV export
 - Offline app shell after first successful visit
 
@@ -28,9 +29,9 @@ ADD TO YOUR IPHONE 17 PRO
 5. Open Guest Room Planner from its new Home Screen icon.
 
 USING IT
-- Calendar: browse months; tap a booking strip to edit it.
-- Add booking: enter guest, GR number, check-in and check-out.
-- Check-out is the departure date and is not treated as an occupied night.
+- Calendar: browse months; tap any date to see the bookings and room status for that date. Calendar taps do not open the editor.
+- Add booking: enter guest, GR number, check-in date and ETA, check-out date and ETD. Times are optional.
+- Check-out date is counted as booked. A room cannot be assigned to another booking on the same check-out date. The booked-date count includes both the check-in and check-out dates.
 - Availability: enter a date range to see which rooms are free.
 - Bookings: search, edit or cancel existing entries.
 - Backup: download a JSON backup regularly. CSV is for viewing the register in spreadsheet apps.
